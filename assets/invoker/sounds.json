@@ -1,0 +1,130 @@
+{
+  "hex": {
+    "sounds": [
+      {
+        "name": "invoker:hex",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "refresher": {
+    "sounds": [
+      {
+        "name": "invoker:refresher",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "invoke": {
+    "sounds": [
+      {
+        "name": "invoker:invoke",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "deafening_blast": {
+    "sounds": [
+      {
+        "name": "invoker:deafening_blast",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "chaos_meteor": {
+    "sounds": [
+      {
+        "name": "invoker:chaos_meteor",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "forge_spirit": {
+    "sounds": [
+      {
+        "name": "invoker:forge_spirit",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "sun_strike": {
+    "sounds": [
+      {
+        "name": "invoker:sun_strike",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "alacrity": {
+    "sounds": [
+      {
+        "name": "invoker:alacrity",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "tornado": {
+    "sounds": [
+      {
+        "name": "invoker:tornado",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "emp": {
+    "sounds": [
+      {
+        "name": "invoker:emp",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "ice_wall": {
+    "sounds": [
+      {
+        "name": "invoker:ice_wall",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "ghost_walk": {
+    "sounds": [
+      {
+        "name": "invoker:ghost_walk",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cold_snap_tick": {
+    "sounds": [
+      {
+        "name": "invoker:cold_snap_tick",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "cold_snap": {
+    "sounds": [
+      {
+        "name": "invoker:cold_snap",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "attack_windup": {
+    "sounds": [
+      {
+        "name": "invoker:attack_windup",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "attack_release": {
+    "sounds": [
+      {
+        "name": "invoker:attack_release",
+        "attenuation_distance": 24
+      }
+    ]
+  }
+}

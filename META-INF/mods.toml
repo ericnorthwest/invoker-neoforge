@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="invoker"
+version="0.3.5"
+displayName="Invoker"
+authors="Pavel"
+description='''Playable Invoker transformation with Quas, Wex, Exort and ten invoked spells. Unofficial fan adaptation.'''
+[[dependencies.invoker]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.23,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.invoker]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
